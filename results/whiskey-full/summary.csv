@@ -1,0 +1,4 @@
+configuration,workloads,mean_mpki,mean_reduction_pct,defined_reductions,promotions,reversions
+TAGE-SC-L,1,6.45401,0.0,1,0,0
+LLBP,1,6.254997,3.083554862802107,1,0,0
+LLBP-X,1,6.22805,3.5010866880432756,1,953,901

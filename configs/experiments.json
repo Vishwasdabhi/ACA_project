@@ -1,0 +1,16 @@
+{
+  "TAGE-SC-L": ["tage"],
+  "LLBP": ["llbp"],
+  "LLBP-X": ["llbpx"],
+  "LLBP W2": ["llbp", "--depth", "2"],
+  "LLBP W64": ["llbp", "--depth", "64"],
+  "X fixed W2": ["llbpx", "--depth", "2", "--split", "0"],
+  "X W2 short": ["llbpx", "--depth", "2"],
+  "X adaptive uniform": ["llbpx", "--split", "0"],
+  "CTT 4K": ["llbpx", "--ctt", "4096"],
+  "CTT 8K": ["llbpx", "--ctt", "8192"],
+  "Hth 37": ["llbpx", "--hth", "37"],
+  "Hth 112": ["llbpx", "--hth", "112"],
+  "Hth 1444": ["llbpx", "--hth", "1444"],
+  "Switch limit 3": ["llbpx", "--switch", "3"]
+}

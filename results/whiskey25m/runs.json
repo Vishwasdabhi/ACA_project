@@ -1,0 +1,95 @@
+{
+  "traces": [
+    {
+      "file": "whiskey.426708.trace.gz",
+      "sha256": "dc5b55eabda364f8d202c7a30d6c0353a36bfb1390433e51f15d6ef8c07e0c3e"
+    }
+  ],
+  "configurations": {
+    "TAGE-SC-L": [
+      "tage"
+    ],
+    "LLBP": [
+      "llbp"
+    ],
+    "LLBP-X": [
+      "llbpx"
+    ]
+  },
+  "warmup": 10000000,
+  "measure": 15000000,
+  "rows": [
+    {
+      "workload": "whiskey.426708",
+      "configuration": "TAGE-SC-L",
+      "model": "tage",
+      "warmup": 10000000,
+      "instructions": 15000000,
+      "conditional": 2190793,
+      "correct": 2112839,
+      "incorrect": 77954,
+      "accuracy_pct": 96.441745,
+      "mpki": 5.196933,
+      "backing_kib": 0,
+      "total_kib": 64,
+      "depth": 0,
+      "split": 0,
+      "ctt_entries": 0,
+      "hth": 232,
+      "switch_limit": 7,
+      "pb_providers": 0,
+      "accepted_allocations": 0,
+      "range_drops": 0,
+      "promotions": 0,
+      "reversions": 0
+    },
+    {
+      "workload": "whiskey.426708",
+      "configuration": "LLBP",
+      "model": "llbp",
+      "warmup": 10000000,
+      "instructions": 15000000,
+      "conditional": 2190793,
+      "correct": 2114293,
+      "incorrect": 76500,
+      "accuracy_pct": 96.508114,
+      "mpki": 5.1,
+      "backing_kib": 515,
+      "total_kib": 579,
+      "depth": 8,
+      "split": 0,
+      "ctt_entries": 0,
+      "hth": 232,
+      "switch_limit": 7,
+      "pb_providers": 139447,
+      "accepted_allocations": 112757,
+      "range_drops": 27528,
+      "promotions": 0,
+      "reversions": 0
+    },
+    {
+      "workload": "whiskey.426708",
+      "configuration": "LLBP-X",
+      "model": "llbpx",
+      "warmup": 10000000,
+      "instructions": 15000000,
+      "conditional": 2190793,
+      "correct": 2114079,
+      "incorrect": 76714,
+      "accuracy_pct": 96.498346,
+      "mpki": 5.114267,
+      "backing_kib": 524.357421875,
+      "total_kib": 588.357421875,
+      "depth": 0,
+      "split": 1,
+      "ctt_entries": 6144,
+      "hth": 232,
+      "switch_limit": 7,
+      "pb_providers": 213271,
+      "accepted_allocations": 129264,
+      "range_drops": 13168,
+      "promotions": 119,
+      "reversions": 83
+    }
+  ]
+}

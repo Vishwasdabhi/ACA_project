@@ -1,0 +1,7 @@
+/build*/
+/.venv/
+/benchmarks/external/
+/results/local*/
+__pycache__/
+*.pyc
+.DS_Store

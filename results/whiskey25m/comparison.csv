@@ -1,0 +1,4 @@
+workload,configuration,model,warmup,instructions,conditional,correct,incorrect,accuracy_pct,mpki,backing_kib,total_kib,depth,split,ctt_entries,hth,switch_limit,pb_providers,accepted_allocations,range_drops,promotions,reversions,reduction_pct
+whiskey.426708,TAGE-SC-L,tage,10000000,15000000,2190793,2112839,77954,96.441745,5.196933,0,64,0,0,0,232,7,0,0,0,0,0,0.0
+whiskey.426708,LLBP,llbp,10000000,15000000,2190793,2114293,76500,96.508114,5.1,515,579,8,0,0,232,7,139447,112757,27528,0,0,1.8652025553531515
+whiskey.426708,LLBP-X,llbpx,10000000,15000000,2190793,2114079,76714,96.498346,5.114267,524.357421875,588.357421875,0,1,6144,232,7,213271,129264,13168,119,83,1.5906816840700944
